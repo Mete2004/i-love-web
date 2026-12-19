@@ -1,0 +1,204 @@
+/**************/
+/* @FONT-FACE */
+/**************/
+
+@font-face {
+  font-family: "Saira Stencil";
+  src: url("fonts/SairaStencil.ttf") format("truetype");
+  font-weight: 100 900;
+  font-stretch: 50% 125%;
+}
+
+@font-face {
+  font-family: "Kablammo";
+  src: url("fonts/Kablammo.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Plastic";
+  src: url("fonts/Plastic.woff2") format("woff2");
+  font-weight: 150 900;
+}
+
+@font-face {
+  font-family: "Cheeeze";
+  src: url("fonts/Cheeeze.woff2") format("woff2");
+}
+
+
+
+
+/*****************/
+/* SAIRA STENCIL */
+/*****************/
+
+section:nth-of-type(1) {
+
+	background-color:forestgreen;
+
+	h2 {
+	color:lightgoldenrodyellow;
+
+	font-family: "Saira Stencil", sans-serif;
+	font-weight: 100;
+	font-stretch: 50%;
+	transition: 1s;
+
+	&:hover {
+		font-weight: 900;
+		font-stretch: 125%;
+	}
+	}
+}
+
+
+
+
+
+/************/
+/* KABLAMMO */
+/************/
+
+section:nth-of-type(2) {
+
+	background-color:yellow;
+
+	h2 {
+		background-image:linear-gradient(in oklch,mediumblue,deeppink);
+		background-clip: text;
+		color:transparent;
+		font-weight:400;
+		font-family: "Kablammo", sans-serif;
+		font-variation-settings: "MORF" 0;
+		transition: 1s;
+
+		&:hover {
+			font-variation-settings: "MORF" 60;
+		}
+	}
+}
+
+
+
+
+
+/***********/
+/* PLASTIC */
+/***********/
+
+section:nth-of-type(3) {
+
+	background-color:mediumvioletred;
+
+	h2 {
+		color:white;
+		font-family: "Plastic", sans-serif;
+		font-variation-settings: "wght" 150, "SRIF" 100;
+		transition: font-variation-settings 1s;
+
+		&:hover {
+			font-variation-settings: "wght" 900, "SRIF" 1000;
+		}
+	}
+}
+
+
+
+
+
+/***********/
+/* CHEEEZE */
+/***********/
+
+section:nth-of-type(4) {
+
+	background-color:mediumblue;
+
+	h2 {
+		background-image: url("images/gatenkaas.jpg");
+		background-size:2em auto;
+		background-position:center center;
+		background-clip:text;
+		color:transparent;
+		font-weight:400;
+		font-family: "Cheeeze", sans-serif;
+		font-variation-settings: "yest" 0, "grvt" 0, "temp" 0;
+		transition: font-variation-settings 1s;
+
+
+		&:hover {
+			font-variation-settings: "yest" 1000, "grvt" 1000, "temp" 1000;
+		}
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*************************************/
+/* BASIS - HOEF JE NIETS MEE TE DOEN */
+/*************************************/
+
+@layer basis {
+	
+	* {
+		box-sizing:border-box;
+	}
+
+	html {
+		color-scheme:light dark;	
+	}
+	
+	body {
+		display:grid;
+		place-content:safe center;
+		text-align:center;
+	}
+	
+	h1 {
+		width:min-content;
+		margin:.2em auto;
+		font-size:clamp(2.5rem, 2rem + 2.5vw, 3.5rem);
+	}
+
+	main {
+		font-size:clamp(1rem, 0.5rem + 2.5vw, 2rem);
+
+		display:grid;
+		justify-content:center;
+		justify-items:center;
+		gap:1em;
+
+	}
+
+	section {
+		border-radius:2rem;
+		corner-shape:squircle;
+		justify-self:center;
+		padding:2rem;
+	}
+
+	h2 {
+		margin:0;
+		font-size: clamp(2.5rem, 0.75rem + 8.75vw, 6rem);
+		line-height:1;
+	}
+}
